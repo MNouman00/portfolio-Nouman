@@ -6,8 +6,8 @@ export const skillGroups = [
   },
   {
     category: "Framework",
-    icon: "fa-react",
-    skills: ["React"],
+    icon: "fa-next",
+    skills: ["Next"],
   },
   {
     category: "Programming",

@@ -74,7 +74,7 @@ export default function Header() {
 
       {/* Tech pills */}
       <div className="flex flex-wrap gap-2 mb-6">
-        {["Nextt", "Django", "LangChain", "LangGraph", "FastAPI", "AWS", "Docker"].map(
+        {["Next", "Django", "LangChain", "LangGraph", "FastAPI", "AWS", "Docker"].map(
           (tech) => (
             <span
               key={tech}

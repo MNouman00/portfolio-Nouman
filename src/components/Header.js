@@ -69,12 +69,12 @@ export default function Header() {
         <span className="text-[var(--color-text)] font-medium">
           intelligent, scalable applications
         </span>{" "}
-        with React, Python, and Generative AI.
+        with Next, Python, and Generative AI.
       </p>
 
       {/* Tech pills */}
       <div className="flex flex-wrap gap-2 mb-6">
-        {["React", "Django", "LangChain", "LangGraph", "FastAPI", "AWS", "Docker"].map(
+        {["Nextt", "Django", "LangChain", "LangGraph", "FastAPI", "AWS", "Docker"].map(
           (tech) => (
             <span
               key={tech}

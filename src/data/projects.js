@@ -194,4 +194,36 @@ export const projects = [
     github: "https://github.com/MNouman00/langgraph-website-chatbot",
     live: "https://langgraph-website-chatbot.vercel.app",
   },
+    {
+    id: "new-project-id",
+    slug: "new-project-slug",
+    title: "Project Title — Subtitle",
+    description:
+      "Short concise description that fits on the card.",
+    longDescription:
+      "Detailed paragraph for the project detail page.",
+    features: [
+      "Feature 1",
+      "Feature 2",
+      "Feature 3",
+    ],
+    howItWorks: [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+    ],
+    challenges: [
+      "Challenge 1",
+      "Challenge 2",
+    ],
+    result:
+      "Short summary of the result/impact.",
+    tech: [
+      "Tech 1",
+      "Tech 2",
+      "Tech 3",
+    ],
+    github: "https://github.com/MNouman00/your-repo",
+    live: "https://your-project.vercel.app",
+  },
 ];
